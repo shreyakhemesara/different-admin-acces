@@ -33,7 +33,7 @@ app.get('/admin', adminAuth, async (req, res) => {
 
         ])
         res.status(200).json({
-            message: "it is the admin data", userData
+            message: "it is the admin data", allUsers: userData
         })
     } catch (error) {
         res.status(400).json({
